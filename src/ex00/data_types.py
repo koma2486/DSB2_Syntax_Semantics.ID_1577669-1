@@ -18,7 +18,7 @@ def data_types():
         type(var_tuple).__name__,
         type(var_set).__name__
     ]
-    print(f"[{(", ".join(type_list))}]")
+    print(f"[{(', '.join(type_list))}]")
     
 
 if __name__ == '__main__':
